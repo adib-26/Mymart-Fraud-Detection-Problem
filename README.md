@@ -21,10 +21,7 @@ Mymart-Fraud-Detection-Problem-main/
 ├── Section A.ipynb                 # Main modelling notebook
 ├── mymart_transactions_v1.csv      # Source transaction data (not modified)
 ├── README.md                       # Project guide
-├── Section_B_Diagnosis.pdf         # Pipeline audit report
-├── Section_B_output.png            # Policy table written by Section A.ipynb
-├── Section_C_BusinessBrief.pdf     # Non-technical business brief
-└── Section_D_AILog.pdf             # AI interaction log
+└── Section_B_output.png            # Policy table written by Section A.ipynb
 ```
 
 ## Dataset
@@ -104,12 +101,9 @@ The MLP should be treated as a **risk-ranking tool**, not an autonomous decline 
 
 Raw scores are not calibrated probabilities. The notebook fits Platt scaling on the validation period, which preserves ranking, and reports Brier skill on the test period against a constant equal to the training chargeback rate. A negative skill score means the raw scores are worse probabilities than that constant.
 
-## Sections B–D
+## Section B
 
-- `Section_B_Diagnosis.pdf` documents the original pipeline audit: leakage, unsuitable accuracy reporting, and missing imbalance handling.
-- `Section_B_output.png` is the review-policy table, written by `Section A.ipynb` on a white background.
-- `Section_C_BusinessBrief.pdf` communicates the business case to non-technical stakeholders.
-- `Section_D_AILog.pdf` records AI-assisted development interactions for the assignment disclosure.
+`Section_B_output.png` is the review-policy table, written by `Section A.ipynb` on a white background.
 
 ## Limitations and Next Steps
 
